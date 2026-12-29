@@ -1,5 +1,18 @@
 # Changelog
 
+## [26.149.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.148.0...v26.149.0) (2026-12-29)
+
+
+### Features
+
+* **add:** JGQW01-63-SlD ([#14316](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14316)) ([6adb258](https://github.com/Koenkk/zigbee-herdsman-converters/commit/6adb258c2000414f8172fe10f7ad0acb1cca0733))
+
+
+### Bug Fixes
+
+* Moes AM43-0.45/40-ES-EB: show a single tilt control in Home Assistant tilt mode ([#14313](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14313)) ([d80d491](https://github.com/Koenkk/zigbee-herdsman-converters/commit/d80d491ad24f24ac0e2d385bc9438e0d192153c4))
+* SONOFF SNZB-01P: report battery as the power source ([#14315](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14315)) ([221f24f](https://github.com/Koenkk/zigbee-herdsman-converters/commit/221f24f7ded52dd52bfb49485c5f1de4917e288c))
+
 ## [26.148.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.147.0...v26.148.0) (2026-12-29)
 
 
